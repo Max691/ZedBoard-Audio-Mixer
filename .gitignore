@@ -1,0 +1,7 @@
+/build/
+/external/
+.Xil/
+*.jou
+*.log
+__pycache__/
+.DS_Store
